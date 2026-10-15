@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="1ffb04ab-5f95-4124-a53a-392dadb51590" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="JavaScript File" />
+        <option value="Class" />
+        <option value="HTML File" />
+      </list>
+    </option>
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000266188275149" />
+      <entry key="S2" value="1.089104665086366" />
+      <entry key="S5" value="1.7369100926967869" />
+      <entry key="S10" value="2.9620553617868612" />
+      <entry key="S30" value="5.416648149676846" />
+      <entry key="S60" value="6.538486562913189" />
+      <entry key="M2" value="7.354389154901385" />
+      <entry key="M5" value="9.251260772711037" />
+      <entry key="M10" value="11.921346406802114" />
+      <entry key="M15" value="13.863021960482" />
+      <entry key="M30" value="17.265385275172157" />
+      <entry key="H1" value="20.016897068138906" />
+      <entry key="H2" value="21.81763916079184" />
+      <entry key="H4" value="22.855442373196674" />
+      <entry key="D1" value="23.80128485932632" />
+      <entry key="W1" value="23.971409775715525" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.7845840978967508" />
+      <entry key="MS500" value="0.9526637740121076" />
+      <entry key="S2" value="1.074271406796542" />
+      <entry key="S5" value="1.7148859175229918" />
+      <entry key="S10" value="2.9343277700842383" />
+      <entry key="S30" value="5.396501379930368" />
+      <entry key="S60" value="6.525931702091687" />
+      <entry key="M2" value="7.346812284360697" />
+      <entry key="M5" value="9.246359007006486" />
+      <entry key="M10" value="11.917811992666683" />
+      <entry key="M15" value="13.860258691131866" />
+      <entry key="M30" value="17.263718539419866" />
+      <entry key="H1" value="20.015967308467943" />
+      <entry key="H2" value="21.81714544684117" />
+      <entry key="H4" value="22.85518755903773" />
+      <entry key="D1" value="23.80124121221087" />
+      <entry key="W1" value="23.97140351053921" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3Jo7TEZfCgU4DWLBjlwt23RYfyo" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;Spring Boot.FacultyAppointmentSystemApplication.executor&quot;: &quot;Run&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/tanoo/OneDrive/Desktop/spring/faculty-appointment-system/faculty-appointment-system&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\tanoo\OneDrive\Desktop\spring\faculty-appointment-system\faculty-appointment-system\src\main\resources\templates" />
+      <recent name="C:\Users\tanoo\OneDrive\Desktop\spring\faculty-appointment-system\faculty-appointment-system\src\main\resources\templates\fragments" />
+      <recent name="C:\Users\tanoo\OneDrive\Desktop\spring\faculty-appointment-system\faculty-appointment-system\src\main\resources\static\css" />
+      <recent name="C:\Users\tanoo\OneDrive\Desktop\spring\faculty-appointment-system\faculty-appointment-system\src\main\resources\static\js" />
+      <recent name="C:\Users\tanoo\OneDrive\Desktop\spring\faculty-appointment-system\faculty-appointment-system\src\main\resources\static" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.25134.95" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.25134.95" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1ffb04ab-5f95-4124-a53a-392dadb51590" name="Changes" comment="" />
+      <created>1790315572789</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1790315572789</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
