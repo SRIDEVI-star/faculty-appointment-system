@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<div th:fragment="topbar" class="topbar">
+    <div class="topbar-brand">
+        <span class="brand-icon">🎓</span>
+        <span class="brand-text">Faculty Availability &amp; Appointment System</span>
+    </div>
+    <div class="topbar-actions">
+        <div class="notif-wrap">
+            <button class="icon-btn" id="notifBtn" type="button" title="Notifications">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 10-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 01-3.4 0"/></svg>
+                <span class="notif-badge" id="notifBadge" style="display:none;">0</span>
+            </button>
+            <div class="notif-dropdown" id="notifDropdown" style="display:none;">
+                <div class="notif-dropdown-header">Notifications</div>
+                <div id="notifList" class="notif-list">
+                    <p class="notif-empty">No new notifications</p>
+                </div>
+            </div>
+        </div>
+        <div class="user-chip" id="userChip">
+            <span class="user-avatar" id="userAvatar">?</span>
+            <span class="user-name" id="userName">...</span>
+            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+            <div class="user-dropdown" id="userDropdown" style="display:none;">
+                <a href="#" id="logoutBtn" class="dropdown-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>
+                    Logout
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<nav th:fragment="sidebarStudent(active)" class="sidebar">
+    <a href="#" class="sidebar-link" data-view="dashboard" th:classappend="${active=='dashboard'} ? ' active' : ''">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></svg>
+        <span>Dashboard</span>
+    </a>
+    <a href="#" class="sidebar-link" data-view="directory" th:classappend="${active=='directory'} ? ' active' : ''">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M2 20c0-3 3-5 7-5s7 2 7 5"/><circle cx="17" cy="8" r="2.5"/><path d="M22 20c0-2.5-2-4-4-4.5"/></svg>
+        <span>Faculty Directory</span>
+    </a>
+    <a href="#" class="sidebar-link" data-view="requests" th:classappend="${active=='requests'} ? ' active' : ''">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+        <span>My Requests</span>
+    </a>
+    <div class="sidebar-spacer"></div>
+    <a href="#" class="sidebar-link sidebar-logout" id="sidebarLogoutBtn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>
+        <span>Logout</span>
+    </a>
+</nav>
+
+<nav th:fragment="sidebarFaculty" class="sidebar">
+    <a href="#availabilitySection" class="sidebar-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+        <span>Availability</span>
+    </a>
+    <a href="#coursesSection" class="sidebar-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-2-1.5-5-2-8-1v13c3-1 6-.5 8 1 2-1.5 5-2 8-1V5c-3-1-6-.5-8 1z"/></svg>
+        <span>Courses</span>
+    </a>
+    <a href="#timetableSection" class="sidebar-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+        <span>Weekly Timetable</span>
+    </a>
+    <a href="#requestsSection" class="sidebar-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+        <span>Appointment Requests</span>
+    </a>
+    <div class="sidebar-spacer"></div>
+    <a href="#" class="sidebar-link sidebar-logout" id="sidebarLogoutBtn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>
+        <span>Logout</span>
+    </a>
+</nav>
+
+<nav th:fragment="sidebarAdmin" class="sidebar">
+    <a href="#departmentsSection" class="sidebar-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18"/><path d="M9 7h1M9 11h1M9 15h1M14 7h1M14 11h1M14 15h1"/></svg>
+        <span>Departments</span>
+    </a>
+    <a href="#studentsSection" class="sidebar-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 4-6 8-6s8 2 8 6"/></svg>
+        <span>Students</span>
+    </a>
+    <a href="#facultySection" class="sidebar-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M2 20c0-3 3-5 7-5s7 2 7 5"/><circle cx="17" cy="8" r="2.5"/><path d="M22 20c0-2.5-2-4-4-4.5"/></svg>
+        <span>Faculty</span>
+    </a>
+    <div class="sidebar-spacer"></div>
+    <a href="#" class="sidebar-link sidebar-logout" id="sidebarLogoutBtn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>
+        <span>Logout</span>
+    </a>
+</nav>
+
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+<div th:replace="~{fragments/layout :: topbar}"></div>
+
+<div class="app-shell">
+    <div th:replace="~{fragments/layout :: sidebarAdmin}"></div>
+
+    <main class="main-content">
+        <div class="page-header">
+            <div>
+                <h1 class="page-title">Admin Dashboard</h1>
+                <p class="page-subtitle">Manage student and faculty accounts across the system.</p>
+            </div>
+        </div>
+
+        <section class="card" id="departmentsSection">
+            <h2 class="card-title">Departments</h2>
+            <div id="departmentsList" class="tag-list"></div>
+        </section>
+
+        <section class="card" id="studentsSection">
+            <h2 class="card-title">Students</h2>
+            <table class="data-table">
+                <thead>
+                <tr><th>Name</th><th>Email</th><th>Roll No.</th><th>Department</th><th>Status</th><th>Actions</th></tr>
+                </thead>
+                <tbody id="studentsBody"></tbody>
+            </table>
+        </section>
+
+        <section class="card" id="facultySection">
+            <h2 class="card-title">Faculty</h2>
+            <table class="data-table">
+                <thead>
+                <tr><th>Name</th><th>Email</th><th>Cabin</th><th>Department</th><th>Availability</th><th>Status</th><th>Actions</th></tr>
+                </thead>
+                <tbody id="facultyBody"></tbody>
+            </table>
+        </section>
+    </main>
+</div>
+
+<script th:src="@{/js/api.js}"></script>
+<script th:src="@{/js/admin.js}"></script>
+</body>
+</html>
