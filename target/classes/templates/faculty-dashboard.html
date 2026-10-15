@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Faculty Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+<div th:replace="~{fragments/layout :: topbar}"></div>
+
+<div class="app-shell">
+    <div th:replace="~{fragments/layout :: sidebarFaculty}"></div>
+
+    <main class="main-content">
+        <div class="page-header">
+            <div>
+                <h1 class="page-title">Faculty Dashboard</h1>
+                <p class="page-subtitle">Manage your availability, courses, timetable and appointment requests.</p>
+            </div>
+        </div>
+
+        <section class="card" id="availabilitySection">
+            <h2 class="card-title">My Availability</h2>
+            <div class="availability-row">
+                <select id="availabilityStatus" class="filter-select">
+                    <option value="OPEN">OPEN</option>
+                    <option value="URGENT_ONLY">URGENT_ONLY</option>
+                    <option value="NOT_AVAILABLE">NOT_AVAILABLE</option>
+                </select>
+                <button id="updateAvailabilityBtn" class="btn btn-primary btn-small">Update Status</button>
+            </div>
+        </section>
+
+        <section class="card" id="coursesSection">
+            <h2 class="card-title">My Courses</h2>
+            <form id="courseForm" class="inline-form">
+                <input type="text" id="courseCode" placeholder="Course Code (e.g. CS301)" required>
+                <input type="text" id="courseName" placeholder="Course Name" required>
+                <button type="submit" class="btn btn-primary btn-small">Add Course</button>
+            </form>
+            <table class="data-table">
+                <thead><tr><th>Code</th><th>Name</th><th>Actions</th></tr></thead>
+                <tbody id="coursesBody"></tbody>
+            </table>
+        </section>
+
+        <section class="card" id="timetableSection">
+            <h2 class="card-title">Weekly Timetable</h2>
+            <form id="timetableForm" class="inline-form">
+                <select id="slotDay" required>
+                    <option value="MONDAY">Monday</option>
+                    <option value="TUESDAY">Tuesday</option>
+                    <option value="WEDNESDAY">Wednesday</option>
+                    <option value="THURSDAY">Thursday</option>
+                    <option value="FRIDAY">Friday</option>
+                    <option value="SATURDAY">Saturday</option>
+                    <option value="SUNDAY">Sunday</option>
+                </select>
+                <input type="time" id="slotStart" required>
+                <input type="time" id="slotEnd" required>
+                <button type="submit" class="btn btn-primary btn-small">Add Slot</button>
+            </form>
+            <div id="timetableErrorBox" class="error-box" style="display:none;"></div>
+            <table class="data-table">
+                <thead><tr><th>Day</th><th>Time</th><th>Actions</th></tr></thead>
+                <tbody id="timetableBody"></tbody>
+            </table>
+        </section>
+
+        <section class="card" id="requestsSection">
+            <h2 class="card-title">Appointment Requests</h2>
+            <table class="data-table">
+                <thead>
+                <tr><th>Student</th><th>Requested Time</th><th>Reason</th><th>Urgent</th><th>Status</th><th>Actions</th></tr>
+                </thead>
+                <tbody id="appointmentsBody"></tbody>
+            </table>
+        </section>
+    </main>
+</div>
+
+<script th:src="@{/js/api.js}"></script>
+<script th:src="@{/js/faculty.js}"></script>
+</body>
+</html>

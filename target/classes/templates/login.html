@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login - Faculty Appointment System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body class="auth-body">
+<div class="auth-shell">
+    <div class="auth-brand-panel">
+        <div class="auth-brand-content">
+            <span class="brand-icon-lg">🎓</span>
+            <h1>Faculty Availability &amp; Appointment System</h1>
+            <p>Check faculty availability, browse timetables, and request appointments — all in one place.</p>
+        </div>
+    </div>
+    <div class="auth-form-panel">
+        <div class="auth-card">
+            <h2>Welcome back</h2>
+            <p class="auth-subtitle">Log in to continue</p>
+            <div id="errorBox" class="error-box" style="display:none;"></div>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" required>
+                </div>
+                <button type="submit" class="btn btn-primary full-width">Login</button>
+            </form>
+            <p class="auth-switch">Don't have an account? <a th:href="@{/register}">Register here</a></p>
+        </div>
+    </div>
+</div>
+<script th:src="@{/js/api.js}"></script>
+<script th:src="@{/js/login.js}"></script>
+</body>
+</html>

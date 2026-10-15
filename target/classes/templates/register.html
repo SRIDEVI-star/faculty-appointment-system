@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Register - Faculty Appointment System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body class="auth-body">
+<div class="auth-shell">
+    <div class="auth-brand-panel">
+        <div class="auth-brand-content">
+            <span class="brand-icon-lg">🎓</span>
+            <h1>Faculty Availability &amp; Appointment System</h1>
+            <p>Create an account to get started as a student, faculty member, or admin.</p>
+        </div>
+    </div>
+    <div class="auth-form-panel">
+        <div class="auth-card">
+            <h2>Create an Account</h2>
+            <p class="auth-subtitle">Join the platform</p>
+            <div id="errorBox" class="error-box" style="display:none;"></div>
+            <form id="registerForm">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" minlength="6" required>
+                </div>
+                <div class="form-group">
+                    <label for="role">I am a</label>
+                    <select id="role" required>
+                        <option value="">-- Select role --</option>
+                        <option value="STUDENT">Student</option>
+                        <option value="FACULTY">Faculty</option>
+                        <option value="ADMIN">Admin</option>
+                    </select>
+                </div>
+
+                <div id="studentFields" class="conditional-fields" style="display:none;">
+                    <div class="form-group">
+                        <label for="rollNumber">Roll Number</label>
+                        <input type="text" id="rollNumber">
+                    </div>
+                    <div class="form-group">
+                        <label for="studentDepartment">Department</label>
+                        <input type="text" id="studentDepartment">
+                    </div>
+                </div>
+
+                <div id="facultyFields" class="conditional-fields" style="display:none;">
+                    <div class="form-group">
+                        <label for="facultyDepartment">Department</label>
+                        <input type="text" id="facultyDepartment">
+                    </div>
+                    <div class="form-group">
+                        <label for="cabinNumber">Cabin Number</label>
+                        <input type="text" id="cabinNumber">
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary full-width">Register</button>
+            </form>
+            <p class="auth-switch">Already have an account? <a th:href="@{/login}">Login here</a></p>
+        </div>
+    </div>
+</div>
+<script th:src="@{/js/api.js}"></script>
+<script th:src="@{/js/register.js}"></script>
+</body>
+</html>
